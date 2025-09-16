@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skills | Esperance Portfolio Website</title>
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Internal CSS -->
+  <style>
+    header { position: sticky; top: 0; background: purple; color: white; display: flex; justify-content: space-between; align-items: center; padding: 15px 40px; }
+    nav ul { list-style: none; display: flex; gap: 20px; margin: 0; padding: 0; }
+    nav ul li a { color: white; text-decoration: none; font-weight: bold; }
+    nav ul li a:hover { color: maroon; }
+    .skills { max-width: 900px; margin: 100px auto; }
+    .skills h2 { text-align: center; color: purple; margin-bottom: 30px; }
+    .skills-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px; }
+    .skills-list li { list-style: none; background: #f9f9f9; padding: 15px; border-radius: 8px; border-left: 5px solid maroon; font-size: 16px; }
+    footer { background: maroon; color: white; text-align: center; padding: 15px 0; margin-top: 50px; }
+  </style>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Esperance Portfolio Website</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="skills.html" style="color:white;">Skills</a></li> <!-- Inline CSS -->
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Skills Section -->
+  <section class="skills">
+    <h2>My Skills</h2>
+    <ul class="skills-list">
+      <li>HTML, CSS & JavaScript</li>
+      <li>PHP & MySQL</li>
+      <li>Responsive Web Design</li>
+      <li>Git & GitHub</li>
+      <li>UI/UX Principles</li>
+    </ul>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Esperance Portfolio Website | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

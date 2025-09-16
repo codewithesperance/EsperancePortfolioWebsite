@@ -1,0 +1,48 @@
+/* General Reset */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; color: #000; background: #fff; }
+
+/* Header */
+.site-header {
+  background-color: purple;
+  color: white;
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 1000;
+}
+.site-header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+}
+.logo { font-size: 1.5rem; font-weight: bold; }
+.nav-links a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+  font-weight: bold;
+}
+.nav-links a:hover { color: maroon; }
+
+/* Footer */
+.site-footer {
+  background-color: maroon;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 2rem;
+}
+.site-footer a { color: white; text-decoration: none; }
+.site-footer a:hover { color: purple; }
+
+/* Hero Section */
+.hero {
+  background: linear-gradient(to right, purple, maroon);
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+}
+.hero h2 { font-size: 2.5rem; margin-bottom: 10px; }
+.hero p { font-size: 1.2rem; }

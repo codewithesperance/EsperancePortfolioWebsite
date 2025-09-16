@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About - Esperance Portfolio Website</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      background-color: white;
+      color: black;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      background: purple;
+      color: white;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 15px 30px;
+    }
+    header h1 { margin: 0; }
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+      margin: 0; padding: 0;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+    }
+    nav ul li a:hover { color: maroon; }
+    main { padding: 30px; text-align: center; }
+    footer {
+      background: maroon;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+    img {
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  border: 4px solid maroon;
+  object-fit: contain;
+  background: white;
+
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Esperance Portfolio Website</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <h2>About Me</h2>
+    <!-- Image line -->
+    <img src="images/image.jpg" alt="Esperance Profile Picture">
+    <p>
+      Hi, I am <strong>Esperance</strong>, a passionate web developer specializing in frontend and backend technologies.  
+      With a background in computer science, I have built responsive websites using  
+      <span style="color: purple;">HTML, CSS, JavaScript</span> and  
+      <span style="color: maroon;">PHP</span>.
+    </p>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Esperance Portfolio Website</p>
+  </footer>
+
+</body>
+</html>
